@@ -3,3 +3,5 @@ My FIrst Git Project
 Learing git @ 16:12 on 30/12/2026
 FIrst Commit now. 
 
+I have pushed this file to Github from VS Code and now making changes in order to push again. 
+This is called modifying a file 
