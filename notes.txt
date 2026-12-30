@@ -1,0 +1,5 @@
+My FIrst Git Project 
+
+Learing git @ 16:12 on 30/12/2026
+FIrst Commit now. 
+
