@@ -1,0 +1,7 @@
+This is the Exercise: Make Another Commit 
+
+I have created a file called plannig.txt
+I am adding some text 
+I will then save next 
+Stage after 
+Then make a commit with the message "Added Project planning doc"
